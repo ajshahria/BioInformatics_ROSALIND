@@ -1,12 +1,14 @@
 # BIC_LAB
 
-This folder contains a small set of Python scripts for working with DNA sequences. Each file focuses on a simple bioinformatics task and can be run directly from the terminal.
+This folder contains a small set of Python scripts for solving introductory bioinformatics problems. Each file focuses on a simple task and can be run directly from the terminal.
 
 ## Files
 
 - [Counting_DNA.py](Counting_DNA.py) — Counts the number of adenine (A), cytosine (C), guanine (G), and thymine (T) nucleotides in a DNA string.
 - [DNA_INTO_RNA.py](DNA_INTO_RNA.py) — Converts a DNA sequence into RNA by replacing every T with U.
-- [Strand_of_DNA.py](Strand_of_DNA.py) — Produces the complementary DNA strand by reversing the sequence and swapping A↔T and C↔G.
+- [Strand_of_DNA.py](Strand_of_DNA.py) — Produces the reverse complement of a DNA sequence by reversing it and swapping A↔T and C↔G.
+- [identifying_DNA.py](identifying_DNA.py) — Finds the labeled FASTA sequence with the highest GC-content.
+- [rabbits_relations.py](rabbits_relations.py) — Calculates the rabbit population after a specified number of months.
 
 ## How to run
 
@@ -16,6 +18,8 @@ Use Python to execute any script:
 python Counting_DNA.py
 python DNA_INTO_RNA.py
 python Strand_of_DNA.py
+python identifying_DNA.py
+python rabbits_relations.py
 ```
 
 ## Examples
@@ -63,5 +67,30 @@ ACGT
 ```
 
 > The reverse-complement logic transforms the strand in the opposite direction while preserving the base pairing rule.
+
+### Identifying DNA by GC-content
+
+Input FASTA records into `identifying_DNA.py`. Finish interactive input with a blank line, or redirect input from a file.
+
+Output:
+
+```text
+Rosalind_0808
+60.919540
+```
+
+### Rabbit relations
+
+Input:
+
+```text
+5 3
+```
+
+Output:
+
+```text
+19
+```
 
 This project is useful for practicing basic DNA manipulation and sequence transformation in Python.
