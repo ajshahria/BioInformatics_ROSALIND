@@ -5,6 +5,7 @@ This folder contains a small set of Python scripts for solving introductory bioi
 ## Files
 
 - [Counting_DNA.py](Counting_DNA.py) — Counts the number of adenine (A), cytosine (C), guanine (G), and thymine (T) nucleotides in a DNA string.
+- [counting_point.py](counting_point.py) — Calculates the Hamming distance between two equal-length DNA strings.
 - [DNA_INTO_RNA.py](DNA_INTO_RNA.py) — Converts a DNA sequence into RNA by replacing every T with U.
 - [Strand_of_DNA.py](Strand_of_DNA.py) — Produces the reverse complement of a DNA sequence by reversing it and swapping A↔T and C↔G.
 - [identifying_DNA.py](identifying_DNA.py) — Finds the labeled FASTA sequence with the highest GC-content.
@@ -16,6 +17,7 @@ Use Python to execute any script:
 
 ```bash
 python Counting_DNA.py
+python counting_point.py
 python DNA_INTO_RNA.py
 python Strand_of_DNA.py
 python identifying_DNA.py
@@ -36,6 +38,21 @@ Output:
 
 ```text
 1 1 1 1
+```
+
+### Hamming distance
+
+Input:
+
+```text
+GAGCCTACTAACGGGAT
+CATCGTAATGACGGCCT
+```
+
+Output:
+
+```text
+7
 ```
 
 ### DNA to RNA
