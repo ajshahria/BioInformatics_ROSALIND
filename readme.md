@@ -9,6 +9,7 @@ This folder contains a small set of Python scripts for solving introductory bioi
 - [DNA_INTO_RNA.py](DNA_INTO_RNA.py) — Converts a DNA sequence into RNA by replacing every T with U.
 - [Strand_of_DNA.py](Strand_of_DNA.py) — Produces the reverse complement of a DNA sequence by reversing it and swapping A↔T and C↔G.
 - [identifying_DNA.py](identifying_DNA.py) — Finds the labeled FASTA sequence with the highest GC-content.
+- [mendels_first_low.py](mendels_first_low.py) — Calculates the probability that two selected organisms produce offspring with the dominant phenotype.
 - [rabbits_relations.py](rabbits_relations.py) — Calculates the rabbit population after a specified number of months.
 
 ## How to run
@@ -21,6 +22,7 @@ python counting_point.py
 python DNA_INTO_RNA.py
 python Strand_of_DNA.py
 python identifying_DNA.py
+python mendels_first_low.py
 python rabbits_relations.py
 ```
 
@@ -108,6 +110,20 @@ Output:
 
 ```text
 19
+```
+
+### Mendel's First Law
+
+Input:
+
+```text
+2 2 2
+```
+
+Output:
+
+```text
+0.78333
 ```
 
 This project is useful for practicing basic DNA manipulation and sequence transformation in Python.
