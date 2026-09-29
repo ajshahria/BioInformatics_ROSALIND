@@ -7,6 +7,7 @@ This folder contains a small set of Python scripts for solving introductory bioi
 - [Counting_DNA.py](Counting_DNA.py) — Counts the number of adenine (A), cytosine (C), guanine (G), and thymine (T) nucleotides in a DNA string.
 - [counting_point.py](counting_point.py) — Calculates the Hamming distance between two equal-length DNA strings.
 - [DNA_INTO_RNA.py](DNA_INTO_RNA.py) — Converts a DNA sequence into RNA by replacing every T with U.
+- [translating_RNA.py](translating_RNA.py) — Translates an RNA sequence into a protein string using the RNA codon table.
 - [Strand_of_DNA.py](Strand_of_DNA.py) — Produces the reverse complement of a DNA sequence by reversing it and swapping A↔T and C↔G.
 - [identifying_DNA.py](identifying_DNA.py) — Finds the labeled FASTA sequence with the highest GC-content.
 - [mendels_first_low.py](mendels_first_low.py) — Calculates the probability that two selected organisms produce offspring with the dominant phenotype.
@@ -20,6 +21,7 @@ Use Python to execute any script:
 python Counting_DNA.py
 python counting_point.py
 python DNA_INTO_RNA.py
+python translating_RNA.py
 python Strand_of_DNA.py
 python identifying_DNA.py
 python mendels_first_low.py
@@ -69,6 +71,20 @@ Output:
 
 ```text
 GAUUACA
+```
+
+### Translating RNA
+
+Input:
+
+```text
+AUGGCCAUGGCGCCCAGAACUGAGAUCAAUAGUACCCGUAUUAACGGGUGA
+```
+
+Output:
+
+```text
+MAMAPRTEINSTRING
 ```
 
 ### Complementary DNA strand
