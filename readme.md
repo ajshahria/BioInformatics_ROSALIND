@@ -7,6 +7,7 @@ This folder contains a small set of Python scripts for solving introductory bioi
 - [Counting_DNA.py](Counting_DNA.py) — Counts the number of adenine (A), cytosine (C), guanine (G), and thymine (T) nucleotides in a DNA string.
 - [counting_point.py](counting_point.py) — Calculates the Hamming distance between two equal-length DNA strings.
 - [DNA_INTO_RNA.py](DNA_INTO_RNA.py) — Converts a DNA sequence into RNA by replacing every T with U.
+- [finding_a_motif.py](finding_a_motif.py) — Finds all positions where a motif appears as a substring in a DNA string.
 - [translating_RNA.py](translating_RNA.py) — Translates an RNA sequence into a protein string using the RNA codon table.
 - [Strand_of_DNA.py](Strand_of_DNA.py) — Produces the reverse complement of a DNA sequence by reversing it and swapping A↔T and C↔G.
 - [identifying_DNA.py](identifying_DNA.py) — Finds the labeled FASTA sequence with the highest GC-content.
@@ -15,12 +16,13 @@ This folder contains a small set of Python scripts for solving introductory bioi
 
 ## How to run
 
-Use Python to execute any script:
+Use Python to execute any script from this folder:
 
 ```bash
 python Counting_DNA.py
 python counting_point.py
 python DNA_INTO_RNA.py
+python finding_a_motif.py
 python translating_RNA.py
 python Strand_of_DNA.py
 python identifying_DNA.py
@@ -71,6 +73,21 @@ Output:
 
 ```text
 GAUUACA
+```
+
+### Finding a motif
+
+Input:
+
+```text
+GATATATGCATATACTT
+ATAT
+```
+
+Output:
+
+```text
+2 4 10
 ```
 
 ### Translating RNA
