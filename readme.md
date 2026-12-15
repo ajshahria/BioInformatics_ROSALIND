@@ -8,6 +8,18 @@ This folder contains a small set of Python scripts for solving introductory bioi
 - [counting_point.py](counting_point.py) — Calculates the Hamming distance between two equal-length DNA strings.
 - [DNA_INTO_RNA.py](DNA_INTO_RNA.py) — Converts a DNA sequence into RNA by replacing every T with U.
 - [finding_a_motif.py](finding_a_motif.py) — Finds all positions where a motif appears as a substring in a DNA string.
+- [ba2h.py](ba2h.py) — Computes the distance between a DNA pattern and a collection of DNA strings.
+- [ba2f.py](ba2f.py) — Searches for motifs using randomized motif search.
+- [ba2g.py](ba2g.py) — Searches for motifs using Gibbs sampling.
+- [ba3a.py](ba3a.py) — Generates the lexicographically sorted k-mer composition of a DNA string.
+- [ba3b.py](ba3b.py) — Reconstructs the string spelled by an ordered genome path.
+- [ba3c.py](ba3c.py) — Constructs the overlap graph of a collection of k-mers.
+- [ba3d.py](ba3d.py) — Constructs the de Bruijn graph of a string.
+- [ba3e.py](ba3e.py) — Constructs the de Bruijn graph of k-mers, preserving repeated edges.
+- [ba3f.py](ba3f.py) — Finds an Eulerian cycle in a directed graph.
+- [ba3g.py](ba3g.py) — Finds an Eulerian path in a directed graph.
+- [ba3h.py](ba3h.py) — Reconstructs a string from its k-mer composition using ba3e.py and ba3g.py.
+- [ba3i.py](ba3i.py) — Generates a k-universal circular binary string using ba3e.py and ba3g.py.
 - [translating_RNA.py](translating_RNA.py) — Translates an RNA sequence into a protein string using the RNA codon table.
 - [Strand_of_DNA.py](Strand_of_DNA.py) — Produces the reverse complement of a DNA sequence by reversing it and swapping A↔T and C↔G.
 - [identifying_DNA.py](identifying_DNA.py) — Finds the labeled FASTA sequence with the highest GC-content.
@@ -23,6 +35,18 @@ python Counting_DNA.py
 python counting_point.py
 python DNA_INTO_RNA.py
 python finding_a_motif.py
+python ba2h.py
+python ba2f.py
+python ba2g.py
+python ba3a.py
+python ba3b.py
+python ba3c.py
+python ba3d.py
+python ba3e.py
+python ba3f.py
+python ba3g.py
+python ba3h.py
+python ba3i.py
 python translating_RNA.py
 python Strand_of_DNA.py
 python identifying_DNA.py
