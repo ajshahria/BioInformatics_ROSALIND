@@ -1,7 +1,7 @@
 import sys
 
-from ba3e import de_bruijn_graph
-from ba3g import eulerian_path
+from codes.ba3e import de_bruijn_graph
+from codes.ba3g import eulerian_path
 
 
 def string_reconstruction(k, patterns):
